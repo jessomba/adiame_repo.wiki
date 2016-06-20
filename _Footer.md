@@ -1,0 +1,1 @@
+<p>&copy; 2016 Adiame<p>
