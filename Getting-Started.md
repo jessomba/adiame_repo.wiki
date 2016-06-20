@@ -1,1 +1,1 @@
-Required tools and installation
+Required tools and installation and environment set up
