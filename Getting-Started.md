@@ -24,3 +24,6 @@ On Linux/Mac, perform the following steps:
 * Download the tar.gz archive corresponding to your environment
 * Change the current directory to where you want to install Java. For easier instructions, let's agree on the /usr/java directory
 * Move the downloaded tar.gz archive to this current directory
+* Unpack the archive with the following command line targeting the name of your archive: tar zxvf jdk-xxx-linux-i586.tar.gz (this example is for a binary archive corresponding to a Linux x86 machine).
+
+You must end up with the /usr/java/jdk1.8.0_92 directory structure that contains the /bin, /db, /jre, /include subdirectories.
