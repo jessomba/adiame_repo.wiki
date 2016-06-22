@@ -33,5 +33,4 @@ You must end up with the /usr/java/jdk1.8.0_92 directory structure that contains
 Detailed steps are:
     
 Ensure JAVA_HOME environment variable is set and points to your JDK installation.
-* Extract distribution archive in any directory
-* unzip apache-maven-3.3.9-bin.zip   or tar xzvf apache-maven-3.3.9-bin.tar.gz
+* Extract distribution archive in any directory: unzip apache-maven-3.3.9-bin.zip or tar xzvf apache-maven-3.3.9-bin.tar.gz
