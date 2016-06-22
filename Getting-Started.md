@@ -27,3 +27,11 @@ On Linux/Mac, perform the following steps:
 * Unpack the archive with the following command line targeting the name of your archive: tar zxvf jdk-xxx-linux-i586.tar.gz (this example is for a binary archive corresponding to a Linux x86 machine).
 
 You must end up with the /usr/java/jdk1.8.0_92 directory structure that contains the /bin, /db, /jre, /include subdirectories.
+
+**Installing Apache Maven**
+
+Detailed steps are:
+    
+Ensure JAVA_HOME environment variable is set and points to your JDK installation.
+* Extract distribution archive in any directory
+* unzip apache-maven-3.3.9-bin.zip   or tar xzvf apache-maven-3.3.9-bin.tar.gz
