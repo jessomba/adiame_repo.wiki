@@ -86,5 +86,5 @@ up to these screens:
 * Configuring experimental performance tweaks: Don't tick the Enable file system caching checkbox
 
 Let the installation finish and click on the Finish button.
-For verification, open your terminal and enter the following command: git –version
+For verification, open your terminal and enter the following command: git --version
 This command should display the installed version.
