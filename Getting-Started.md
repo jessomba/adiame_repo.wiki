@@ -72,9 +72,15 @@ You can verify that the server is reachable from the network by simply pointing 
 
 To install GIT for Linux and Solaris, execute the suggested installation commands using the system's native package manager.
 
-For Mac OS X, double-click on the downloaded ****dmg file to extract the package on your hard
+For Mac OS X, double-click on the downloaded **dmg file to extract the package on your hard
 drive. Navigate to the extracted directory and double-click on the pkg file. Select all the default
 options, one step after an other, up to the Successful Installation screen. Close the screen.
 
 For Windows, execute the downloaded program and follow the default options for every step
 up to these screens:
+
+* Adjusting your PATH environment: Select the Use Git from the Windows Command Prompt option
+* Choosing the SSH executable: Select the Use OpenSSH option
+* Configuring the line endings conversions: Select the Checkout Windows-style and commit Unix-style line endings options
+* Configuring the terminal emulator to use Git Bash: Select Use Windows' default console window
+* Configuring experimental performance tweaks: Don't tick the Enable file system caching checkbox
