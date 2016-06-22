@@ -53,9 +53,9 @@ Once installed the JDK, you have to set the JAVA_HOME environment variable accor
 Once downloaded, extract the archive to a folder and you are done with the installation: 
 * unzip wildfly-10.0.0.Final.zip
 
-Note : Linux/Mac users should be aware that running WildFly as the root user could lead to security breaches; therefore if you installed the application server in a folder owned by root (e.g. /usr/share), change its ownership so that it can be executed by another user without super-user privileges. 
+Note : Linux users should be aware that running WildFly as the root user could lead to security breaches; therefore if you installed the application server in a folder owned by root (e.g. /usr/share), change its ownership so that it can be executed by another user without super-user privileges. 
 
 * You can optionally set the JBOSS_HOME environment variable to the location where WildFly is installed. This will enable starting the application server, which is located on a different path of your file system. 
 
-For example Linux/Mac users: export JBOSS_HOME=/usr/share/wildfly-10.0.0.Final
+For example Linux users: export JBOSS_HOME=/usr/share/wildfly-10.0.0.Final
 
