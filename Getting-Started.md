@@ -67,3 +67,4 @@ You can verify that the server is reachable from the network by simply pointing 
 
 * [http://localhost:8080](http://localhost:8080)
 
+** Installing GIT **
