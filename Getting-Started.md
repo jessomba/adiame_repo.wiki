@@ -84,3 +84,7 @@ up to these screens:
 * Configuring the line endings conversions: Select the Checkout Windows-style and commit Unix-style line endings options
 * Configuring the terminal emulator to use Git Bash: Select Use Windows' default console window
 * Configuring experimental performance tweaks: Don't tick the Enable file system caching checkbox
+
+Let the installation finish and click on the Finish button.
+For verification, open your terminal and enter the following command: git –version
+This command should display the installed version.
