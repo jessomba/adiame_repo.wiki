@@ -88,3 +88,13 @@ up to these screens:
 Let the installation finish and click on the Finish button.
 For verification, open your terminal and enter the following command: git --version
 This command should display the installed version.
+
+**Configuring Eclipse for Java 8, Maven 3, and Wildfly 10**
+
+in progress ...
+
+**Configuring GIT in Eclipse**
+
+in progress ...
+
+
