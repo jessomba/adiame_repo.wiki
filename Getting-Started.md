@@ -17,7 +17,7 @@ Install JDK 8 on the operating system of your choice using the following instruc
 
 On Windows, this is a monitored installation initiated with an executable file:
 * Execute the downloaded file and wait until you reach the next installation step
-* On the installation-step window, pay attention to the destination directory and change it to C:\java\jdk1.8.X_XX (X_XX refers to the latest current version here. We will be using jdk1.8.0_25 in this book. Also, it won't be
+* On the installation-step window, pay attention to the destination directory and change it to C:\java\jdk1.8.X_XX (X_XX refers to the latest current version here. We will be using jdk1.8.0_92 in this project. Also, it won't be
 necessary to install an external JRE, so uncheck the public JRE feature.)
 
 On Linux/Mac, perform the following steps:
