@@ -62,3 +62,7 @@ For example Linux users: export JBOSS_HOME=/usr/share/wildfly-10.0.0.Final
 Change directory to $JBOSS_HOME /bin : 
 * In order to start the application server in standalone mode execute: ./standalone.sh
 * To start the application server using the default configuration in "domain" mode, execute: ./domain.sh
+
+You can verify that the server is reachable from the network by simply pointing your browser to the application server's welcome page, which is reachable by default at the following address: 
+
+* http://localhost:8080
