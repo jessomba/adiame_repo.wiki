@@ -65,4 +65,5 @@ Change directory to $JBOSS_HOME /bin :
 
 You can verify that the server is reachable from the network by simply pointing your browser to the application server's welcome page, which is reachable by default at the following address: 
 
-* http://localhost:8080
+* [http://localhost:8080](http://localhost:8080)
+
