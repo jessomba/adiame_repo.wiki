@@ -37,7 +37,7 @@ Ensure JAVA_HOME environment variable is set and points to your JDK installation
 * Add the bin directory of the created directory apache-maven-3.3.9 to the PATH environment variable.
 * Confirm with mvn -v in a new shell. The result should look similar to : 
 
-
+*******************************************************************************************
     Apache Maven 3.3.3 (7994120775791599e205a5524ec3e0dfe41d4a06; 2015-04-22T04:57:37-07:00)
     Maven home: /opt/apache-maven-3.3.3
     Java version: 1.8.0_45, vendor: Oracle Corporation
