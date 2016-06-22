@@ -59,3 +59,6 @@ Note : Linux users should be aware that running WildFly as the root user could l
 
 For example Linux users: export JBOSS_HOME=/usr/share/wildfly-10.0.0.Final
 
+Change directory to $JBOSS_HOME /bin : 
+* In order to start the application server in standalone mode execute: ./standalone.sh
+* To start the application server using the default configuration in "domain" mode, execute: ./domain.sh
