@@ -165,8 +165,7 @@ http://maven.apache.org/xsd/settings-1.1.0.xsd">
 Note : If you are not on a Windows machine, change JAVA_HOME in this file to your JDK installation directory (/usr/java/
 jdk1.8.0_92).
 
-
-![screenshot](https://drive.google.com/file/d/0B5y8M49yYX59S1dQRFFSREN1Szg/view?ts=576c3f7d)
+![ttt](blob:https://drive.google.com/b501f6ac-a5a4-4400-95c0-a3e68f9ac212)
 
 **Configuring GIT in Eclipse**
 
