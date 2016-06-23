@@ -113,6 +113,15 @@ For Linux/Mac, add this:
 
 just before : --launcher.appendVmargs
 
+_Check the JRE definitions_
+
+Here, a couple of settings need to be verified in Eclipse:
+
+* Open the Preferences menu under Window (on Mac OS X the Preference menu is under the Eclipse menu).
+* In the navigation panel on the left-hand side, open the Java hierarchy and click on Installed JREs under Java.
+* On the central screen, remove any existing JREs that you may already have.
+* Click on the Add… button to add a standard JVM.
+
 **Configuring GIT in Eclipse**
 
 in progress ...
