@@ -124,6 +124,12 @@ Here, a couple of settings need to be verified in Eclipse:
 * Enter C:\java\jdk1.8.0_92 (or /usr/java/...) as JRE home.
 * And enter jdk1.8.0_92 as JRE name.
 
+Note : We tell Eclipse to use the Java Runtime Environment of JDK 8.
+
+Now, we will check the compiler compliance level:
+* In the navigation panel, click on Compiler under Java.
+* Check that the Compiler compliance level is set to 1.8 in the drop-down list.
+
 **Configuring GIT in Eclipse**
 
 in progress ...
