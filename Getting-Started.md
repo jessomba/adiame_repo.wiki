@@ -109,7 +109,7 @@ C:\java\jdk1.8.0_92\jre\bin\server\jvm.dll
 For Linux/Mac, add this:
 
 -vm                                                                                                                  
-/usr/java/jdk1.8.0_25/jre/lib/{your.architecture}/server/libjvm.so
+/usr/java/jdk1.8.0_92/jre/lib/{your.architecture}/server/libjvm.so
 
 just before : --launcher.appendVmargs
 
