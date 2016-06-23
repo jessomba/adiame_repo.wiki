@@ -126,9 +126,23 @@ Here, a couple of settings need to be verified in Eclipse:
 
 Note : We tell Eclipse to use the Java Runtime Environment of JDK 8.
 
-Now, we will check the compiler compliance level:
+_Now, we will check the compiler compliance level_ :
+
 * In the navigation panel, click on Compiler under Java.
 * Check that the Compiler compliance level is set to 1.8 in the drop-down list.
+
+_After this, we need to check the Maven configuration_ :
+
+* Still in the navigation panel of the Preferences menu, open the Maven hierarchy and navigate to Maven | Installations.
+* We will specify here which Maven installation we plan to use. For the purpose of this project, the embedded Maven will be perfect. Or if you want to use the previous installed maven, click on Add. Then in : 
+   - Installation Home put : C:\apache-maven-3.3.9
+   - Installation Name put : apache-maven-3.3.9
+* Back in the navigation panel, go to Maven | User Settings.
+* Set the local repository to <home-directory>/.m2/repository.
+* For the User Settings field, create a settings.xml file in the .m2 directory: <home-directory>/.m2/settings.xml.
+* Edit the settings.xml file and add the following block:
+
+
 
 **Configuring GIT in Eclipse**
 
