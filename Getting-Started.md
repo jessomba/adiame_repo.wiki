@@ -91,7 +91,7 @@ This command should display the installed version.
 
 **Configuring Eclipse for Java 8, Maven 3, and Wildfly 10**
 
-in progress ...
+This section entails configuration technics to develop efficiently on Eclipse with Java, Maven, and wildfly.
 
 **Configuring GIT in Eclipse**
 
