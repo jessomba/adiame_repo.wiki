@@ -121,6 +121,8 @@ Here, a couple of settings need to be verified in Eclipse:
 * In the navigation panel on the left-hand side, open the Java hierarchy and click on Installed JREs under Java.
 * On the central screen, remove any existing JREs that you may already have.
 * Click on the Add… button to add a standard JVM.
+* Enter C:\java\jdk1.8.0_92 (or /usr/java/...) as JRE home.
+* And enter jdk1.8.0_92 as JRE name.
 
 **Configuring GIT in Eclipse**
 
