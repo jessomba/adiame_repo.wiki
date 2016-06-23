@@ -111,7 +111,7 @@ For Linux/Mac, add this:
 -vm                                                                                                                  
 /usr/java/jdk1.8.0_92/jre/lib/{your.architecture}/server/libjvm.so
 
-just before : --launcher.appendVmargs
+just before (in the eclipse.ini file) : --launcher.appendVmargs
 
 _Check the JRE definitions_
 
