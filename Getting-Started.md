@@ -166,7 +166,7 @@ Note : If you are not on a Windows machine, change JAVA_HOME in this file to you
 jdk1.8.0_92).
 
 
-![screenshot](https://drive.google.com/file/d/0B5y8M49yYX59S1dQRFFSREN1Szg/view?usp=sharing)
+![screenshot](https://drive.google.com/file/d/0B5y8M49yYX59S1dQRFFSREN1Szg/view?usp=sharing_eid&ts=576c3f7d)
 
 **Configuring GIT in Eclipse**
 
