@@ -99,12 +99,14 @@ In the Eclipse directory, where you have previously extracted the Eclipse archiv
 can find the eclipse.ini file. It is a text file that contains a few command-line
 options in order to control the Eclipse startup.
 
-    * The Eclipse community recommends to specify the path to our JVM here. Hence, depending on your system, add the following two lines at the top of the file:
+The Eclipse community recommends to specify the path to our JVM here. Hence, depending on your system, add the following two lines at the top of the file:
 
 For Windows, add the following:
+
 -vm
 C:\java\jdk1.8.0_92\jre\bin\server\jvm.dll
 For Linux/Mac, add this:
+
 -vm
 /usr/java/jdk1.8.0_25/jre/lib/{your.architecture}/server/libjvm.so
 
