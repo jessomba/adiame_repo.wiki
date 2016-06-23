@@ -165,7 +165,7 @@ http://maven.apache.org/xsd/settings-1.1.0.xsd">
 Note : If you are not on a Windows machine, change JAVA_HOME in this file to your JDK installation directory (/usr/java/
 jdk1.8.0_92).
 
-* Go back to the navigation panel and click on Maven. Then check the following :
+* Go back to the navigation panel and click on Maven. Then tick the following :
  
  - Do not automatically update dependencies from remotes repositories.
  - Debug output
