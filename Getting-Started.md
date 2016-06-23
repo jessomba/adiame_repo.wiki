@@ -108,7 +108,8 @@ C:\java\jdk1.8.0_92\jre\bin\server\jvm.dll
 
 For Linux/Mac, add this:
 
--vm                                                                                                                  /usr/java/jdk1.8.0_25/jre/lib/{your.architecture}/server/libjvm.so
+-vm                                                                                                                  
+/usr/java/jdk1.8.0_25/jre/lib/{your.architecture}/server/libjvm.so
 
 
 **Configuring GIT in Eclipse**
