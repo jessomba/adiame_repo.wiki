@@ -159,6 +159,8 @@ _After this, we need to check the Maven configuration_ :
       `<activeProfile>compiler</activeProfile>`
   `</activeProfiles>`
 `</settings>`
+***
+
 
 
 Note : If you are not on a Windows machine, change JAVA_HOME in this file to your JDK installation directory (/usr/java/
