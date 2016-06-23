@@ -142,22 +142,22 @@ _After this, we need to check the Maven configuration_ :
 * For the User Settings field, create a settings.xml file in the .m2 directory: <home-directory>/.m2/settings.xml.
 * Edit the settings.xml file and add the following block:
 
-````<settings xmlns="http://maven.apache.org/SETTINGS/1.1.0"````
-````xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"````
-````xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.1.0````
-````http://maven.apache.org/xsd/settings-1.1.0.xsd">````
-  ````<profiles>````
-    ````<profile>````
-      ````<id>compiler</id>````
-      ````<properties>````
-         ````<JAVA_HOME>C:\java\jdk1.8.0_92</JAVA_HOME>````
-      ````</properties>````
-    ````</profile>````
-  ````</profiles>````
-  ````<activeProfiles>````
-      ````<activeProfile>compiler</activeProfile>````
-  ````</activeProfiles>````
-````</settings>````
+<settings xmlns="http://maven.apache.org/SETTINGS/1.1.0"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.1.0
+http://maven.apache.org/xsd/settings-1.1.0.xsd">
+<profiles>
+<profile>
+<id>compiler</id>
+<properties>
+<JAVA_HOME>C:\java\jdk1.8.0_25</JAVA_HOME>
+</properties>
+</profile>
+</profiles>
+<activeProfiles>
+<activeProfile>compiler</activeProfile>
+</activeProfiles>
+</settings>
 
 
 
