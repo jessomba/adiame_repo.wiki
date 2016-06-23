@@ -93,7 +93,7 @@ This command should display the installed version.
 
 This section entails configuration technics to develop efficiently on Eclipse with Java, Maven, and wildfly.
 
-* Customization of the eclipse.ini file
+_Customization of the eclipse.ini file_
 
 In the Eclipse directory, where you have previously extracted the Eclipse archive, you
 can find the eclipse.ini file. It is a text file that contains a few command-line
@@ -111,6 +111,7 @@ For Linux/Mac, add this:
 -vm                                                                                                                  
 /usr/java/jdk1.8.0_25/jre/lib/{your.architecture}/server/libjvm.so
 
+just before : --launcher.appendVmargs
 
 **Configuring GIT in Eclipse**
 
