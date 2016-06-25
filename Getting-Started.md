@@ -6,7 +6,8 @@
 1. Wildfly-10.0.0.Final : [wildfly 10.0.0.Final](http://wildfly.org/downloads/).
 1. Git : [Git](https://git-scm.com/downloads).
 
-**Installing Eclipse for JEE Developers and Java SE 8**
+Installing Eclipse for JEE Developers and Java SE 8
+===================================================
 
 Extract the downloaded archive into an eclipse directory from the steps:
 * C:\Users\{system.username}\eclipse: Extract it here if you are on Windows.
